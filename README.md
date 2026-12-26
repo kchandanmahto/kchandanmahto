@@ -36,6 +36,30 @@
 
 ---
 
+
+---
+
+## 🟩 365-Day GitHub Activity
+
+<div align="center">
+
+<p><b>CONSISTENCY • LEARNING • BUILDING</b></p>
+
+<p>Every contribution represents a step forward.</p>
+
+<img
+  src="https://ghchart.rshah.org/26A641/kchandanmahto"
+  alt="Chandan Kumar's GitHub contribution activity"
+  width="95%"
+/>
+
+<p><i>Small steps every day. Better code every year.</i></p>
+
+</div>
+
+---
+
+
 ## 🧩 Engineering Philosophy
 
 <div align="center">
