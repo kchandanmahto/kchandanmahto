@@ -20,7 +20,7 @@
 
 </div>
 
----
+<!-- ---
 
 ## 🐍 Contribution Activity
 
@@ -34,7 +34,34 @@
 
 </div>
 
----
+--- -->
+
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/kchandanmahto/kchandanmahto/output/github-contribution-grid-snake-dark.svg"
+  />
+
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/kchandanmahto/kchandanmahto/output/github-contribution-grid-snake.svg"
+  />
+
+  <img
+    width="90%"
+    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/kchandanmahto/kchandanmahto/output/github-contribution-grid-snake.svg"
+  />
+
+</picture>
+
+</div>
+
 
 ## 🧩 Engineering Philosophy
 
